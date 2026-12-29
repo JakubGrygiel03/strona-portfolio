@@ -31,3 +31,9 @@ export function getFeaturedProjects(): Project[] {
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((project) => project.slug === slug);
 }
+
+export function getProjectsBySlugs(slugs: string[]): Project[] {
+  return slugs
+    .map((slug) => getProjectBySlug(slug))
+    .filter((project): project is Project => Boolean(project));
+}

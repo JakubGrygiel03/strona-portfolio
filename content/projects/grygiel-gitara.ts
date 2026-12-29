@@ -12,8 +12,8 @@ export const grygielGitara: Project = {
   cover: "/covers/grygiel-gitara.webp",
   coverMobile: "/covers/grygiel-gitara-m.webp",
   siteUrl: "https://grygielgitara.pl",
-  highlightMetric: "Tylko koszt domeny",
-  benefits: ["Wszystko w jednym miejscu", "Tylko koszt domeny", "Zapisy bez dzwonienia"],
+  highlightMetric: "Bez platformy kursowej",
+  benefits: ["Wszystko w jednym miejscu", "Bez platformy kursowej", "Zapisy bez dzwonienia"],
   summary:
     "Strona i zaplecze dla nauczyciela muzyki. Uczeń sam wybiera termin lekcji próbnej albo kupuje e-book, a po zalogowaniu ma nuty i materiały. Zamiast wiadomości, notesu i ręcznego wysyłania plików.",
   headline:
@@ -45,12 +45,12 @@ export const grygielGitara: Project = {
     },
     {
       title: "Zostaje domena",
-      body: "Serwer nie ma abonamentu. W roku odnawia się własną domenę. Osobna platforma do kursów i kalendarza to często 150–300 zł miesięcznie. Tego rachunku nie ma.",
+      body: "Kursy, pliki i kalendarz są na własnej stronie. Osobna platforma do kursów i kalendarza to często 150–300 zł miesięcznie. Tego rachunku nie ma.",
     },
   ],
   technologies: ["Next.js", "Supabase", "Stripe", "Rezerwacje", "PWA"],
   metrics: [
-    { label: "Serwer", value: "0 zł", detail: "Strona stoi bez abonamentu. Stałym kosztem zostaje roczna domena." },
+    { label: "Platforma", value: "własna", detail: "Bez abonamentu za osobną platformę do kursów i kalendarza." },
     { label: "Zapisy", value: "z kalendarza", detail: "Uczeń wybiera wolną godzinę. Potwierdzenie jest w panelu, nie w trakcie lekcji." },
     { label: "Materiały", value: "na koncie", detail: "Nuty i pliki czekają po zalogowaniu. Nie trzeba dosyłać ich mailem." },
     { label: "E-book", value: "od razu", detail: "Po płatności plik jest do pobrania, a mail z potwierdzeniem wychodzi sam." },
@@ -75,7 +75,7 @@ export const grygielGitara: Project = {
     afterPoints: [
       "Uczeń sam wybiera wolny termin z kalendarza",
       "Materiały czekają na koncie po zalogowaniu",
-      "0 zł za serwer. Zostaje roczna domena",
+      "Bez abonamentu za platformę kursową",
       "Licznik lekcji i historia spotkań w panelu",
     ],
   },

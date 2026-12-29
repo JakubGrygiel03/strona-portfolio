@@ -8,7 +8,7 @@ import { FitSection } from "@/components/sections/fit-section";
 import { Hero } from "@/components/sections/hero";
 import { MetricsBar } from "@/components/sections/metrics-bar";
 import { OfferBoard } from "@/components/sections/offer-board";
-import { ProcessFlow } from "@/components/sections/process-flow";
+import { ProcessTeaser } from "@/components/sections/process-teaser";
 import { ProjectGrid } from "@/components/sections/project-grid";
 import { ScopeSection } from "@/components/sections/scope-section";
 import { TechMatrix } from "@/components/sections/tech-matrix";
@@ -46,7 +46,7 @@ export default function HomePage() {
       <OfferBoard />
       <ProjectGrid projects={getAllProjects()} />
       <AboutSection />
-      <ProcessFlow />
+      <ProcessTeaser />
       <FitSection />
       <ScopeSection />
       <CarePlans />

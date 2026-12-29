@@ -7,9 +7,9 @@ const guarantees = [
       "Jestem pod telefonem albo na e-mailu. Jeśli cokolwiek wymaga drobnej korekty, poprawki tekstu czy upewnienia się, że wszystko gra — pomagam od ręki w ramach dobrej relacji.",
   },
   {
-    title: "Darmowe utrzymanie w chmurze",
+    title: "Utrzymanie bez mojego abonamentu",
     detail:
-      "Twoja strona stoi stabilnie i bezawaryjnie bez konieczności opłacania komercyjnego hostingu. Jedynym corocznym kosztem jest Twoja domena.",
+      "Strona działa w chmurze, bez płatnych wtyczek. Koszt domeny i hostingu znasz przed startem.",
   },
   {
     title: "100% własności i otwarty kod",
@@ -60,7 +60,7 @@ export function CarePlans() {
             Opcjonalna opieka po 30 dniach
           </h3>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-body">
-            Sam hosting jest darmowy. Pakiety poniżej to w 100% opcjonalny święty spokój — dla tych, którzy nie chcą
+            Pakiety poniżej to w 100% opcjonalny święty spokój — dla tych, którzy nie chcą
             sami doglądać techniki.
           </p>
         </div>

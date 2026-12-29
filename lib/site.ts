@@ -5,7 +5,7 @@ export const siteConfig = {
   headline: "Strona, która jasno tłumaczy ofertę i sprawia, że klient wybiera Ciebie.",
   title: "GrygielStudio — szybkie strony bez szablonu i bez abonamentu",
   description:
-    "Tworzę szybkie strony bez gotowych szablonów i bez opłat za hosting. Wizytówka, rezerwacje albo sklep — rozmawiasz bezpośrednio ze mną. Gdańsk i cała Polska.",
+    "Tworzę szybkie strony bez gotowych szablonów i bez mojego abonamentu. Wizytówka, rezerwacje albo sklep — rozmawiasz bezpośrednio ze mną. Gdańsk i cała Polska.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "grygielstudio@gmail.com",
   phoneDisplay: "602 106 390",
   phoneHref: "tel:602106390",

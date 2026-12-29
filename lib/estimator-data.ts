@@ -48,7 +48,6 @@ export const packages: EstimatePackage[] = [
       "Projekt responsywny",
       "Formularz z e-mailem",
       "Przycisk telefonu",
-      "Hosting 0 zł",
       "Podstawowe SEO",
     ],
     allowedAddOnIds: ["bookingBasic", "cmsBasic", "blog", "multilang"],

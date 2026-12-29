@@ -161,6 +161,7 @@ details[open] .faq-answer {
   .tilt-glare,
   .rise,
   .swap-in,
+  .hero-slide,
   html.js[data-motion="1"] [data-reveal]:not(.is-in),
   html.js[data-motion="1"] [data-reveal].is-in {
     animation: none;
@@ -193,12 +194,29 @@ details[open] .faq-answer {
 
 /* Reakcje na myszkę (tylko urządzenia z kursorem) */
 .device-shot,
+.device-phone-shot,
 .device-phone {
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.project-card-frame {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.35s ease;
 }
 @media (hover: hover) {
-  .tilt-surface:hover .device-shot { transform: scale(1.04); }
-  .tilt-surface:hover .device-phone { transform: translateY(-8px); }
+  .tilt-surface:hover .device-shot {
+    transform: scale(1.035);
+  }
+  .tilt-surface:hover .device-phone-shot {
+    transform: translateY(-18%);
+  }
+  .tilt-surface:hover .device-phone {
+    transform: translateY(-6px);
+  }
+  .project-card-frame:hover {
+    transform: translateY(-6px);
+  }
   #oferta article,
   #proces li {
     transition: translate 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
@@ -210,6 +228,23 @@ details[open] .faq-answer {
     box-shadow: 0 22px 40px -28px rgba(27, 67, 50, 0.55);
   }
 }
+a,
+button {
+  transition-property: color, background-color, border-color, transform, box-shadow, opacity;
+  transition-duration: 200ms;
+}
 @media (prefers-reduced-motion: reduce) {
-  .hero-slide, .device-shot, .device-phone, #oferta article, #proces li { transition: none; transform: none; translate: none; }
+  .hero-slide,
+  .device-shot,
+  .device-phone,
+  .device-phone-shot,
+  .project-card-frame,
+  #oferta article,
+  #proces li,
+  a,
+  button {
+    transition: none;
+    transform: none;
+    translate: none;
+  }
 }

@@ -12,8 +12,8 @@ export const weddingPlatform: Project = {
   cover: "/covers/adrianna-i-jan.webp",
   coverMobile: "/covers/adrianna-i-jan-m.webp",
   siteUrl: "https://adrianna-i-jan.pl",
-  highlightMetric: "Tylko koszt domeny",
-  benefits: ["Tylko koszt domeny", "RSVP bez dzwonienia", "Dojazd do sali"],
+  highlightMetric: "Jeden adres dla gości",
+  benefits: ["Jeden adres dla gości", "RSVP bez dzwonienia", "Dojazd do sali"],
   summary:
     "Zaproszenie i potwierdzenie przyjazdu pod jednym adresem. Gość z telefonu potwierdza obecność, wybiera dietę i włącza dojazd do kościoła albo sali. Zamiast telefonów i arkusza.",
   headline: "Przygotowania bez wydzwaniania do gości i bez gubienia ustaleń na kartkach.",

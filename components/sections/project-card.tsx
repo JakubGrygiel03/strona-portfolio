@@ -15,7 +15,7 @@ export function ProjectCard({
   return (
     <TiltSurface
       className={featured ? "rounded-2xl md:col-span-2" : "rounded-2xl"}
-      frameClassName="border-2 border-[#8a8a8a] bg-surface shadow-sm transition-[border-color,box-shadow] duration-200 hover:border-cobalt hover:shadow-[0_24px_50px_-28px_rgba(27,67,50,0.45)]"
+      frameClassName="project-card-frame border-2 border-[#8a8a8a] bg-surface shadow-sm transition-[border-color,box-shadow,transform] duration-300 hover:border-cobalt hover:shadow-[0_24px_50px_-28px_rgba(27,67,50,0.45)]"
       revealDelay={revealDelay}
     >
     <article className="group relative flex h-full cursor-pointer flex-col overflow-hidden rounded-2xl bg-surface p-5">

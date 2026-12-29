@@ -2,9 +2,9 @@ import { reveal } from "@/lib/reveal";
 
 const points = [
   {
-    gain: "Oszczędzasz 400–1 200 zł każdego roku",
-    title: "0 zł rocznie za serwer",
-    body: "Nie wciskam drogiego hostingu na abonament. Strona działa w chmurze z darmowym certyfikatem SSL. Płacisz raz za wykonanie, a potem jedynym corocznym kosztem jest odnowienie domeny, około 60–100 zł.",
+    gain: "Koszty znasz przed startem",
+    title: "Bez mojego abonamentu",
+    body: "Płacisz za wykonanie, a opieka po starcie jest do wyboru. Domenę i hosting dobieramy do strony i przed startem wiesz, ile kosztują.",
   },
   {
     gain: "Więcej klientów z telefonu",
@@ -34,7 +34,7 @@ const points = [
 ];
 
 const figures = [
-  { value: "0 zł", label: "ukrytych opłat za serwer" },
+  { value: "0 zł", label: "ukrytych opłat" },
   { value: "< 1 s", label: "otwarcie strony na telefonie" },
   { value: "100%", label: "praw autorskich i dostępu do kodu" },
   { value: "30 dni", label: "opieki po starcie, w cenie" },

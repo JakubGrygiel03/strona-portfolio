@@ -17,7 +17,7 @@ const offers = [
     includes: [
       "Jedna lekka strona: o mnie, oferta, cennik, galeria i kontakt pod jednym adresem.",
       "Formularz z mailem do Ciebie i przycisk, żeby zadzwonić z telefonu.",
-      "Szybko otwiera się na telefonie. Za serwer nie ma stałej opłaty.",
+      "Szybko otwiera się na telefonie. Bez mojego abonamentu.",
     ],
   },
   {

@@ -15,7 +15,7 @@ const questions = [
   },
   {
     q: "Co dzieje się po publikacji strony?",
-    a: "Po podpięciu domeny masz 30 dni spokojnego wsparcia technicznego w cenie projektu. Jeśli w trakcie pierwszego miesiąca zauważysz potrzebę drobnej korekty lub zmiany danych — poprawiam to od ręki. Strona stoi na darmowej, szybkiej chmurze, więc jedynym stałym kosztem w skali roku pozostaje Twoja domena.",
+    a: "Po podpięciu domeny masz 30 dni spokojnego wsparcia technicznego w cenie projektu. Jeśli w trakcie pierwszego miesiąca zauważysz potrzebę drobnej korekty lub zmiany danych — poprawiam to od ręki. Nie doliczam własnego abonamentu. Koszt domeny i hostingu podaję przed startem.",
   },
 ];
 

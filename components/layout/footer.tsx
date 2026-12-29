@@ -13,7 +13,7 @@ export function Footer() {
         <div {...reveal(70)}>
           <h2 className="text-sm font-medium text-on-ink">Po starcie</h2>
           <p className="mt-3 max-w-xs text-sm leading-6">
-            Hosting w chmurze jest darmowy. Po starcie masz 30 dni wsparcia w cenie. Dalsza opieka, od około 40 zł albo
+            Po starcie masz 30 dni wsparcia w cenie. Dalsza opieka, od około 40 zł albo
             100 zł miesięcznie, jest opcjonalna.
           </p>
         </div>
@@ -36,6 +36,9 @@ export function Footer() {
             © {new Date().getFullYear()} {siteConfig.name}
           </p>
           <p className="flex gap-4">
+            <Link href="/jak-pracuje" className="hover:text-on-ink">
+              Jak pracuję
+            </Link>
             <Link href="/wycena" className="hover:text-on-ink">
               Wycena
             </Link>

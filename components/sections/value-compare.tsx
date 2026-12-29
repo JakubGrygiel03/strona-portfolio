@@ -2,13 +2,13 @@ import { SpeedTable } from "@/components/sections/speed-table";
 
 const points = [
   {
-    title: "Zero stałych faktur za serwer",
-    save: "400 – 1 200 zł",
-    period: "każdego roku",
+    title: "Koszty po starcie znasz z góry",
+    save: "Bez niespodzianek",
+    period: "przed startem",
     market:
       "Klasyczna agencja stawia stronę na WordPressie i podłącza hosting komercyjny. W pierwszym roku jest tanio, często promocja za około 100 zł. Po roku przychodzi faktura odnowieniowa na 500–900 zł, do tego płatny certyfikat SSL za 150 zł i obowiązkowy backup.",
-    here: "Strona działa na bezserwerowej chmurze z darmowym certyfikatem SSL na zawsze.",
-    bill: "Jedyny koszt w roku to odnowienie nazwy domeny, około 60–100 zł. Przez 3 lata zostaje w kieszeni od 1 200 zł do 3 500 zł, których nie oddajesz firmom hostingowym.",
+    here: "Lekka strona bez płatnych wtyczek, z certyfikatem SSL.",
+    bill: "Nie doliczam własnego abonamentu. Domenę i hosting dobieramy do strony, a ich koszt podaję przed startem.",
   },
   {
     title: "Koniec z prowizjami dla portali",

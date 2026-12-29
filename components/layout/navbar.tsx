@@ -12,7 +12,7 @@ import { siteConfig } from "@/lib/site";
 const links = [
   { href: "/#oferta", label: "Oferta" },
   { href: "/#projekty", label: "Realizacje" },
-  { href: "/#proces", label: "Proces" },
+  { href: "/jak-pracuje", label: "Jak pracuję" },
   { href: "/#wycena", label: "Wycena" },
   { href: "/#kontakt", label: "Kontakt" },
 ];
@@ -92,7 +92,7 @@ export function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm text-on-ink-muted transition-colors duration-200 hover:text-on-ink"
+              className="text-sm text-on-ink-muted transition-[color,transform] duration-200 hover:-translate-y-px hover:text-on-ink"
               onClick={(event) => scrollToSection(event, link.href)}
             >
               {link.label}

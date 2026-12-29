@@ -23,7 +23,7 @@ const navigation = [
   { href: "/#oferta", label: "Oferta" },
   { href: "/#projekty", label: "Realizacje" },
   { href: "/#o-mnie", label: "O mnie" },
-  { href: "/#proces", label: "Proces" },
+  { href: "/jak-pracuje", label: "Jak pracuję" },
   { href: "/#wspolpraca", label: "Zakres" },
   { href: "/#opieka", label: "Opieka" },
   { href: "/#pytania", label: "Pytania" },

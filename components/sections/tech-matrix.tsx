@@ -23,7 +23,7 @@ const groups: { title: string; icon: LucideIcon; lead: string; detail: string }[
     icon: Cloud,
     lead: "Docker, Vercel, chmura",
     detail:
-      "Stabilność 24/7 bez opłat za tradycyjny hosting. Architektura bezserwerowa nie zawiesza się przy nagłym wzroście odwiedzin i nie wymaga comiesięcznego opłacania serwera.",
+      "Stabilność bez płatnych wtyczek. Architektura bezserwerowa dobrze znosi nagły wzrost odwiedzin.",
   },
   {
     title: "Płatności i kontakt",
@@ -41,7 +41,7 @@ export function TechMatrix() {
         <SectionHeading
           eyebrow="Zaplecze"
           title="Technologie, które czuć na stronie."
-          description="Nazwy frameworków są mniej ważne niż to, co z nich wynika: szybkość, spokój o dane i brak abonamentu za serwer."
+          description="Nazwy frameworków są mniej ważne niż to, co z nich wynika: szybkość, spokój o dane i przewidywalne koszty."
         />
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           {groups.map((group, index) => (

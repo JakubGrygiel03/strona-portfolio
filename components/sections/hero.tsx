@@ -1,20 +1,18 @@
 import Link from "next/link";
 import { HeroShowcase } from "@/components/sections/hero-showcase";
 import { Button } from "@/components/ui/button";
-import { getAllProjects } from "@/content/projects";
+import { getAllProjects, getProjectsBySlugs } from "@/content/projects";
 import { siteConfig } from "@/lib/site";
 import { pluralForm } from "@/lib/utils";
 
 const examples = getAllProjects().length;
-// Trzy pierwsze z rankingu wyglądu.
-const slides = getAllProjects()
-  .slice(0, 3)
-  .map((project) => ({
-    slug: project.slug,
-    name: project.title.split(" — ")[0] ?? project.title,
-    cover: project.cover,
-    coverMobile: project.coverMobile,
-  }));
+// Trzy najczytelniejsze kadry ze zrzutów: pianista, zespół i scena.
+const slides = getProjectsBySlugs(["dominik-kisiel", "the-medievals", "ordononet"]).map((project) => ({
+  slug: project.slug,
+  name: project.title.split(" — ")[0] ?? project.title,
+  cover: project.cover,
+  coverMobile: project.coverMobile,
+}));
 
 const proof = [
   {

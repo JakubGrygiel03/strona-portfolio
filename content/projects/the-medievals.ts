@@ -27,7 +27,7 @@ export const theMedievals: Project = {
     "Zapytania z formularza potrafiły utknąć albo wpaść w spam.",
   ],
   solution:
-    "Rider i zdjęcia są do pobrania od razu, formularz wysyła maila, a strona jest po polsku, angielsku, hiszpańsku i włosku. Serwer nie ma abonamentu.",
+    "Rider i zdjęcia są do pobrania od razu, formularz wysyła maila, a strona jest po polsku, angielsku, hiszpańsku i włosku. Nie ma wtyczek do pilnowania.",
   outcomes: [
     {
       title: "Materiały bez proszenia managera",
@@ -46,19 +46,19 @@ export const theMedievals: Project = {
       body: "Polski, angielski, hiszpański i włoski. Festiwal z zagranicy czyta ofertę bez osobnego tłumaczenia w mailu.",
     },
     {
-      title: "Zostaje domena",
-      body: "Strona działa bez comiesięcznego rachunku za hosting i bez opieki nad wtyczkami. Stałym kosztem jest domena.",
+      title: "Mniej do pilnowania",
+      body: "Strona działa bez opieki nad wtyczkami, pod własnym adresem.",
     },
   ],
   technologies: ["Next.js", "Supabase", "Resend", "Cztery języki", "Vercel"],
   metrics: [
-    { label: "Koszt stały", value: "domena", detail: "Hostingu nie ma na rachunku co miesiąc. Zostaje odnowienie adresu." },
+    { label: "Wtyczki", value: "brak", detail: "Nie ma dodatków z licencjami do odnawiania." },
     { label: "Pliki", value: "od razu", detail: "Rider, notka i zdjęcia do druku są do pobrania bez maila do zespołu." },
     { label: "Języki", value: "4", detail: "Polski, angielski, hiszpański i włoski. Pod festiwale, nie tylko pod kraj." },
     { label: "Zgłoszenie", value: "mail i zapis", detail: "Formularz zostawia kopię i wysyła wiadomość. Nie zostaje tylko w spamie." },
   ],
   architecture: {
-    pattern: "Organizator pobiera rider i wysyła zapytanie. Mail wychodzi sam, a serwer nie ma abonamentu.",
+    pattern: "Organizator pobiera rider i wysyła zapytanie. Mail wychodzi sam, bez dodatkowych wtyczek.",
     stack: ["Next.js", "Supabase", "Resend", "Cztery języki"],
     databaseSchema: ["zapytania", "statusy", "materiały", "języki"],
     flow: ["Organizator", "Nagranie i PDF", "Formularz", "Mail"],
@@ -78,7 +78,7 @@ export const theMedievals: Project = {
       "Rider, notka i zdjęcia do pobrania od razu",
       "Każde zgłoszenie zostaje zapisane i idzie mailem",
       "Cztery języki pod festiwale w Europie",
-      "Szybka strona bez abonamentu za serwer i bez wtyczek",
+      "Szybka strona bez wtyczek",
     ],
   },
 };
