@@ -31,8 +31,16 @@ export default function PrivacyPage() {
           poprosić o ich usunięcie, pisząc na {siteConfig.email} albo dzwoniąc pod {siteConfig.phoneDisplay}.
         </p>
         <p>
-          Podstawą kontaktu jest Twoja wiadomość. Rozliczenia odbywają się na podstawie umowy o dzieło. Ta strona nie
-          wystawia faktur.
+          Administratorem danych jest {siteConfig.person}. Podstawą przetwarzania jest art. 6 ust. 1 lit. b RODO (działania na Twoją prośbę przed umową i jej wykonanie) oraz art. 6 ust. 1 lit. f RODO (odpowiedź na wiadomość i obrona przed roszczeniami). Podanie danych jest dobrowolne, ale bez nich nie odpowiem. Rozliczenia odbywają się na podstawie umowy o dzieło. Ta strona nie wystawia faktur.
+        </p>
+        <p>
+          Dane obsługują dostawcy: Vercel (hosting), Supabase (baza), Resend (e-maile) i Google (skrzynka Gmail). Część tych dostawców działa także poza Europejskim Obszarem Gospodarczym (np. w USA). Przekazanie odbywa się wtedy na zasadach z RODO, np. na podstawie standardowych klauzul umownych.
+        </p>
+        <p>
+          Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przeniesienia oraz sprzeciwu. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).
+        </p>
+        <p>
+          Ostatnia aktualizacja: 29 grudnia 2026 r.
         </p>
         <p>
           <Link href="/" className="font-medium text-heading underline decoration-cobalt decoration-2 underline-offset-4">
