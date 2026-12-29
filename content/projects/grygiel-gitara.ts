@@ -10,6 +10,7 @@ export const grygielGitara: Project = {
   year: "2026",
   featured: true,
   cover: "/covers/grygiel-gitara.webp",
+  coverMobile: "/covers/grygiel-gitara-m.webp",
   siteUrl: "https://grygielgitara.pl",
   highlightMetric: "Tylko koszt domeny",
   benefits: ["Wszystko w jednym miejscu", "Tylko koszt domeny", "Zapisy bez dzwonienia"],

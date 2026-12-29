@@ -122,7 +122,7 @@ function CommandMenu() {
               {projects.map((project) => (
                 <Command.Item
                   key={project.slug}
-                  value={`${project.title} ${project.client} ${project.technologies.join(" ")}`}
+                  value={`${project.title} ${project.client} ${(project.technologies ?? []).join(" ")}`}
                   onSelect={() => go(`/case-study/${project.slug}`)}
                   className="mt-1 cursor-pointer rounded-lg px-3 py-2 text-sm text-body data-[selected=true]:bg-surface-hover data-[selected=true]:text-heading"
                 >

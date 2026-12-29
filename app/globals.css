@@ -177,3 +177,39 @@ details[open] .faq-answer {
     display: none;
   }
 }
+
+/* Przełączanie realizacji w hero */
+.hero-slide {
+  opacity: 0;
+  transform: translateX(18px) scale(0.985);
+  pointer-events: none;
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hero-slide.is-active {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+/* Reakcje na myszkę (tylko urządzenia z kursorem) */
+.device-shot,
+.device-phone {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) {
+  .tilt-surface:hover .device-shot { transform: scale(1.04); }
+  .tilt-surface:hover .device-phone { transform: translateY(-8px); }
+  #oferta article,
+  #proces li {
+    transition: translate 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  #oferta article:hover,
+  #proces li:hover {
+    translate: 0 -4px;
+    border-color: #1b4332;
+    box-shadow: 0 22px 40px -28px rgba(27, 67, 50, 0.55);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide, .device-shot, .device-phone, #oferta article, #proces li { transition: none; transform: none; translate: none; }
+}

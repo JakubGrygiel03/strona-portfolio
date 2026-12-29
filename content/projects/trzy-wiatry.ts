@@ -10,6 +10,7 @@ export const trzyWiatry: Project = {
   year: "2025",
   featured: true,
   cover: "/covers/trzy-wiatry.webp",
+  coverMobile: "/covers/trzy-wiatry-m.webp",
   siteUrl: "https://trzywiatry.pl",
   highlightMetric: "Zero płatnych wtyczek",
   benefits: ["Zero płatnych wtyczek", "Sklep i zakładka B2B", "Panel pracowni w telefonie"],

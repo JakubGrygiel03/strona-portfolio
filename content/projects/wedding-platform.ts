@@ -10,6 +10,7 @@ export const weddingPlatform: Project = {
   year: "2026",
   featured: true,
   cover: "/covers/adrianna-i-jan.webp",
+  coverMobile: "/covers/adrianna-i-jan-m.webp",
   siteUrl: "https://adrianna-i-jan.pl",
   highlightMetric: "Tylko koszt domeny",
   benefits: ["Tylko koszt domeny", "RSVP bez dzwonienia", "Dojazd do sali"],

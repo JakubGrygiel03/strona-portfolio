@@ -10,6 +10,8 @@ export const salonFryzjerski: Project = {
   year: "2026",
   featured: false,
   cover: "/covers/pani-fryzjerka.webp",
+  coverMobile: "/covers/pani-fryzjerka-m.webp",
+  siteUrl: "https://panifryzjerka.pl",
   highlightMetric: "Bez prowizji Booksy",
   benefits: ["Bez prowizji Booksy", "Cennik według długości włosów", "Własny kalendarz"],
   summary:

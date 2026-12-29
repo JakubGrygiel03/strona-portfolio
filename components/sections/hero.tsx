@@ -1,10 +1,20 @@
 import Link from "next/link";
+import { HeroShowcase } from "@/components/sections/hero-showcase";
 import { Button } from "@/components/ui/button";
 import { getAllProjects } from "@/content/projects";
 import { siteConfig } from "@/lib/site";
 import { pluralForm } from "@/lib/utils";
 
 const examples = getAllProjects().length;
+// Trzy pierwsze z rankingu wyglądu.
+const slides = getAllProjects()
+  .slice(0, 3)
+  .map((project) => ({
+    slug: project.slug,
+    name: project.title.split(" — ")[0] ?? project.title,
+    cover: project.cover,
+    coverMobile: project.coverMobile,
+  }));
 
 const proof = [
   {
@@ -18,20 +28,22 @@ const proof = [
 export function Hero() {
   return (
     <section className="relative z-10">
-      <div className="relative mx-auto max-w-6xl px-6 pb-8 pt-9 sm:pt-14">
+      <div className="relative mx-auto max-w-6xl px-6 pb-8 pt-8 sm:pt-10">
+        <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-10">
+        <div>
         <p className="rise text-sm font-medium text-amber">Przyjmuję projekty na bieżący miesiąc</p>
         <h1
-          className="rise mt-5 max-w-4xl text-4xl font-semibold tracking-[-0.03em] text-on-ink sm:text-5xl"
+          className="rise mt-4 text-4xl font-semibold tracking-[-0.03em] text-on-ink sm:text-5xl lg:text-[2.75rem] lg:leading-[1.1]"
           style={{ animationDelay: "80ms" }}
         >
           {siteConfig.headline}
         </h1>
-        <p className="rise mt-6 max-w-2xl text-lg leading-8 text-on-ink-muted" style={{ animationDelay: "160ms" }}>
+        <p className="rise mt-5 max-w-2xl text-lg leading-8 text-on-ink-muted" style={{ animationDelay: "160ms" }}>
           Tworzę szybkie, przejrzyste strony dla każdego, kto chce jasno pokazać, czym się zajmuje — od firmy i
           fundacji po sklep i rzemiosło. Bez pośredników, bez ociężałych szablonów i bez zgadywania. Rozmawiasz
           bezpośrednio z programistą, który dba o każdy detal — od pierwszego szkicu po uruchomienie.
         </p>
-        <div className="rise mt-10 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "240ms" }}>
+        <div className="rise mt-7 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "240ms" }}>
           <Button asChild size="lg">
             <Link href="/#wycena">Wyceń swój projekt</Link>
           </Button>
@@ -44,8 +56,13 @@ export function Hero() {
             <Link href="/#projekty">Zobacz realizacje</Link>
           </Button>
         </div>
+        </div>
+        <div className="rise" style={{ animationDelay: "280ms" }}>
+          <HeroShowcase slides={slides} />
+        </div>
+        </div>
         <dl
-          className="rise mt-14 grid overflow-hidden rounded-2xl border border-white/10 bg-ink-soft sm:grid-cols-3"
+          className="rise mt-8 grid overflow-hidden rounded-2xl border border-white/10 bg-ink-soft sm:grid-cols-3"
           style={{ animationDelay: "340ms" }}
         >
           {proof.map((item, index) => (

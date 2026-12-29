@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DeviceShowcase } from "@/components/sections/device-showcase";
 import { TiltSurface } from "@/components/motion/tilt-surface";
 import { categoryLabels, stageLabels, type Project } from "@/types/project";
 
@@ -23,7 +24,9 @@ export function ProjectCard({
         aria-label={`Przeczytaj historię: ${project.title}`}
         className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt"
       />
-      <Cover project={project} />
+      <div className="-mx-2.5 -mt-2.5 rounded-xl bg-obsidian p-3">
+        <DeviceShowcase desktop={project.cover} mobile={project.coverMobile} alt={`${project.title}, widok strony`} />
+      </div>
       <div className="mt-4 flex flex-1 flex-col">
         <p className="text-xs font-medium tracking-[0.04em] text-muted uppercase">
           {project.eyebrow ?? categoryLabels[project.category]} · {stageLabels[project.stage]}
@@ -45,7 +48,7 @@ export function ProjectCard({
         ) : (
           <p className="mt-4 border-t border-line pt-4 text-sm font-medium text-heading">{project.highlightMetric}</p>
         )}
-        <p className="mt-3 text-xs leading-5 text-muted">{project.technologies.join(" · ")}</p>
+        <p className="mt-3 text-xs leading-5 text-muted">{(project.technologies ?? []).join(" · ")}</p>
         <div className="mt-auto flex flex-wrap gap-4 pt-5 text-sm font-medium">
           <span className="text-cobalt">Przeczytaj historię</span>
           {project.siteUrl ? (
@@ -62,24 +65,5 @@ export function ProjectCard({
       </div>
     </article>
     </TiltSurface>
-  );
-}
-
-function Cover({ project }: { project: Project }) {
-  return (
-    <div className="relative -mx-2.5 -mt-2.5 aspect-video overflow-hidden rounded-xl bg-white shadow-[0_16px_32px_-20px_rgba(10,10,10,0.65)] ring-1 ring-black/20">
-      {project.cover ? (
-        <img
-          src={project.cover}
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.035]"
-        />
-      ) : (
-        <div className="absolute inset-0 bg-ink">
-          <div aria-hidden="true" className="absolute inset-x-5 top-1/3 h-px bg-white/25" />
-          <div aria-hidden="true" className="absolute bottom-8 left-5 right-12 h-9 rounded-md border border-white/20" />
-        </div>
-      )}
-    </div>
   );
 }

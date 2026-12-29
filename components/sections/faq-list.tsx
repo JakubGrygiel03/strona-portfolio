@@ -22,12 +22,12 @@ const questions = [
 export function FaqList() {
   return (
     <section id="pytania" className="bg-surface py-12">
-      <div className="mx-auto max-w-3xl px-6">
+      <div className="mx-auto grid max-w-6xl gap-6 px-6 lg:grid-cols-[18rem_1fr] lg:gap-12">
         <div {...reveal()}>
           <p className="text-sm font-medium text-cobalt">Pytania</p>
           <h2 className="mt-3 text-3xl font-semibold tracking-[-0.03em] text-heading sm:text-4xl">Zanim napiszesz.</h2>
         </div>
-        <div className="mt-8 divide-y divide-line border-y border-line" {...reveal(70)}>
+        <div className="divide-y divide-line border-y border-line" {...reveal(70)}>
           {questions.map((item) => (
             <details key={item.q} className="group py-4">
               <summary className="cursor-pointer list-none text-base font-medium text-heading [&::-webkit-details-marker]:hidden">

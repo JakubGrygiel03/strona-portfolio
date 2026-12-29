@@ -120,7 +120,7 @@ export function ContactSection() {
           </Button>
           <p className="text-sm leading-6 text-body">
             Nie wysyłam automatycznych formułek. Po otrzymaniu wiadomości odzywam się osobiście w ciągu 24 godzin —
-            zgadujemy się na krótką, luźną rozmowę telefoniczną, wideocall lub kawę (jeśli jesteś na miejscu), żeby na
+            umawiamy się na krótką, luźną rozmowę telefoniczną, wideocall lub kawę (jeśli jesteś na miejscu), żeby na
             spokojnie omówić Twój pomysł.
           </p>
           <p className="text-xs leading-5 text-muted">

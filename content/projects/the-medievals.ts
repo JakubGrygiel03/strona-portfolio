@@ -10,6 +10,7 @@ export const theMedievals: Project = {
   year: "2026",
   featured: true,
   cover: "/covers/the-medievals.webp",
+  coverMobile: "/covers/the-medievals-m.webp",
   siteUrl: "https://www.themedievals.pl",
   highlightMetric: "Rider do pobrania od razu",
   benefits: ["Rider i press kit od razu", "Cztery języki", "Zgłoszenia nie giną"],

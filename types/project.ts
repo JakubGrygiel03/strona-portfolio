@@ -59,17 +59,19 @@ export interface Project {
   headline?: string;
   lead?: string;
   benefits?: string[];
-  challenge: string;
+  challenge?: string;
   challengePoints?: string[];
-  solution: string;
+  solution?: string;
   outcomes?: ProjectOutcome[];
   featured: boolean;
   year: string;
   cover?: string;
+  coverMobile?: string;
   siteUrl?: string;
-  technologies: string[];
-  highlightMetric: string;
-  metrics: ProjectMetric[];
-  architecture: ProjectArchitecture;
+  ownProject?: boolean;
+  technologies?: string[];
+  highlightMetric?: string;
+  metrics?: ProjectMetric[];
+  architecture?: ProjectArchitecture;
   beforeAfter?: BeforeAfter;
 }

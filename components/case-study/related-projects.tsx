@@ -20,7 +20,9 @@ export function RelatedProjects({ currentSlug }: { currentSlug: string }) {
               className="block rounded-xl border border-line bg-surface px-4 py-4 transition-colors duration-200 hover:border-line-strong"
             >
               <span className="block text-sm text-heading">{project.title}</span>
-              <span className="mt-1 block text-sm text-success">{project.highlightMetric}</span>
+              <span className="mt-1 block text-sm text-success">
+                {project.ownProject ? "Własny projekt" : (project.eyebrow ?? project.client)}
+              </span>
             </Link>
           </li>
         ))}

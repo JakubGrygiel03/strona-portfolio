@@ -18,10 +18,10 @@ export function BeforeAfterSlider({ data }: { data: BeforeAfter }) {
         </ul>
       </article>
       <article className="overflow-hidden rounded-2xl border border-cobalt/20 bg-[#f6faf7] shadow-[0_28px_60px_-36px_rgba(27,67,50,0.55)]">
-        <div className="relative border-b border-white/10 bg-ink px-5 py-4 sm:px-6">
+        <div className="relative border-b border-line bg-surface px-5 py-4 sm:px-6">
           <span className="absolute inset-x-0 top-0 h-0.5 bg-amber" />
-          <p className="font-mono text-[11px] tracking-[0.14em] text-amber uppercase">Teraz</p>
-          <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.02em] text-on-ink">{data.afterLabel}</h3>
+          <p className="font-mono text-[11px] tracking-[0.14em] text-cobalt uppercase">Teraz</p>
+          <h3 className="mt-1.5 text-lg font-semibold tracking-[-0.02em] text-heading">{data.afterLabel}</h3>
         </div>
         <div className="px-5 py-5 sm:px-6">
           <p className="text-sm leading-6 text-heading">{data.afterCaption}</p>
